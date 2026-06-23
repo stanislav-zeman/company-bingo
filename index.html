@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A light-hearted bingo game to play along during the company breakfast all-hands." />
+  <title>Company Bingo ☕</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Company Bingo <span class="header__emoji">☕</span></h1>
+    <p class="header__subtitle">Play along during the breakfast all-hands — mark the moments as they come up. Five in a row wins.</p>
+  </header>
+
+  <main class="main">
+    <div id="board" class="board" role="grid" aria-label="Bingo card"></div>
+
+    <div class="controls">
+      <button id="new-card" class="btn" type="button">New card</button>
+    </div>
+  </main>
+
+  <div id="celebration" class="celebration" hidden>
+    <div class="celebration__card" role="alertdialog" aria-labelledby="celebration-title">
+      <h2 id="celebration-title" class="celebration__title">BINGO! 🎉</h2>
+      <p id="celebration-text" class="celebration__text"></p>
+      <button id="celebration-dismiss" class="btn" type="button">Keep playing</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>Your card is saved in this browser. Have a good breakfast.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
