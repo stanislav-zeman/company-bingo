@@ -44,6 +44,7 @@ const PHRASES = [
   "Padne slovo 'transparentně'",
   "Dnešní snídaně se plánovala náhle",
   "Budeme propouštět",
+  "Firemní pantofle",
 ];
 
 const GRID_SIZE = 5;
